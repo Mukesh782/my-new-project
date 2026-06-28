@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Project</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Top Navigation Bar */
+        header {
+            background-color: #1a1a24;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+        }
+
+        header .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #28a745; /* Green Accent */
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #bbb;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            color: white;
+        }
+
+        /* Welcome Dashboard Card */
+        .main-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .dashboard-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            border-top: 5px solid #28a745;
+        }
+
+        .dashboard-card h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #1a1a24;
+        }
+
+        .dashboard-card p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background-color: #e2f0d9;
+            color: #28a745;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 100px;
+            color: #888;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">GitProject</div>
+        <nav>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <div class="dashboard-card">
+            <h1>Repository Setup Complete!</h1>
+            <p>This page was written entirely in Visual Studio Code as a single file and successfully pushed online using Git commands.</p>
+            <span class="status-badge">✔ Git Sync Active</span>
+        </div>
+    </div>
+
+    <footer>
+        <p>Built with HTML & CSS inside VS Code</p>
+    </footer>
+
+</body>
+</html>
